@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/style.css"
+        ],
+        "createdAt": "2026-12-05T22:11:00.025Z",
+        "reason": "Claude triage: .piano button border-bottom is an intentional key-depth effect paired with the pressed translateY; pre-existing, not part of the region-button change"
+      }
+    ]
+  }
+}

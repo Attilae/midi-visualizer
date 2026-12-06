@@ -1,0 +1,3 @@
+[mcp_servers.visual]
+command = "npm"
+args = ["--silent", "run", "mcp"]
